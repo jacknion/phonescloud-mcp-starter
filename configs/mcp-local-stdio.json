@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phones-cloud": {
+      "command": "phones-cloud-cli",
+      "args": ["mcp"]
+    }
+  }
+}

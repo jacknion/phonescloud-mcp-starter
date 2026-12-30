@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "phones-cloud": {
+      "url": "https://www.phones-cloud.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_PHONES_CLOUD_API_KEY"
+      }
+    }
+  }
+}
